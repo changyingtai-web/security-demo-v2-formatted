@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="default-src 'none'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'" http-equiv="Content-Security-Policy"/>
+        <title>
+            ログイン | SECURITY LAB DEMO
+        </title>
+        <link href="style.css" rel="stylesheet"/>
+    </head>
+    <body class="login-page">
+        <header class="login-topbar">
+            <a class="login-brand" href="index.html">
+                <span aria-hidden="true" class="login-brand-mark"></span>
+                Trunk <span class="login-brand-demo"></span>
+            </a>
+            <span class="login-top-note"></span>
+            <a aria-label="学習ガイド" class="login-help" href="corporate.html">?</a>
+        </header>
+
+        <main class="login-main">
+            <p class="login-screen-code">画面番号：DEMO-01</p>
+            <section aria-labelledby="login-title" class="panel login-panel">
+                <div class="login-heading">
+                    <p>SMBC BUSINESS</p>
+                    <h1 id="login-title">ログイン</h1>
+                </div>
+                <label for="a">
+                    ID（メールアドレス形式）
+                </label>
+                <input autocomplete="off" id="a" maxlength="40" placeholder="例：abc@example.com"/>
+                <label for="p">
+                    パスワード
+                </label>
+                <div class="password-field">
+                    <input autocomplete="off" id="p" maxlength="40" type="password"/>
+                    <button aria-label="パスワードを表示" aria-pressed="false" class="password-toggle" id="password-toggle" type="button">
+                        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                            <path d="M2.5 12s3.2-6 9.5-6c2.4 0 4.4.8 6 1.9M21.5 12s-3.2 6-9.5 6c-2.4 0-4.4-.8-6-1.9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path class="eye-slash" d="M3 3l18 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+                        </svg>
+                    </button>
+                </div>
+                <button disabled="" id="login">
+                    ログイン
+                </button>
+                <a class="login-back" href="corporate.html"> パスワードを忘れた場合<span aria-hidden="true">←</span></a>
+                <a class="login-secondary" href="corporate.html">ValueDoorIDでロギン <span aria-hidden="true">›</span></a>
+            </section>
+            <p class="login-reassurance">この画面はセキュリティ学習用です。実際の銀行とは関係ありません。</p>
+
+            <dialog id="warning">
+                <h2>⚠ あなたの個人情報が盗まれました！（模擬）</h2>
+                <p>
+                    もし本物のフィッシングサイトなら、ログイン情報が漏えいしていた可能性があります。
+                    この体験では入力内容を送信・保存していません。
+                </p>
+                <button id="close">
+                    警告を閉じてもう一度試す
+                </button>
+            </dialog>
+        </main>
+
+        <footer class="login-footer">
+            架空のサービスです。実際の銀行とは関係ありません。
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
